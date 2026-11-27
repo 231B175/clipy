@@ -347,6 +347,13 @@ Report security problems privately, as [SECURITY.md](SECURITY.md) describes.
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+## Get Clipy
+
+Clipy is available across multiple platforms.
+
+- **Web:** [Clipy Online](https://clipy.online)
+- **iPhone and iPad:** [App Store](https://apps.apple.com/us/app/clipy-ai-screen-recorder/id6836756677)
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=online.clipy.android)
 
 The speech models are downloaded separately, only when you ask for them, and
 keep their own licenses: "english-fast" is NVIDIA Parakeet TDT-CTC 110M
